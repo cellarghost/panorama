@@ -1,0 +1,9 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/hud_spectate_bar.vcss_c" />
+    </styles>
+    <Panel>
+        <Label id="keyframe_label" class="keybindTitle" text="" >
+        </Label>
+    </Panel>
+</root>

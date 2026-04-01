@@ -1,0 +1,8 @@
+.KeyframeModalVis {
+    visibility: collapse;
+}
+
+.spectate_campath {
+    width: 330px;
+    horizontal-align: left;
+}
